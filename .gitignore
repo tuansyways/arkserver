@@ -1,0 +1,10 @@
+# Runtime saves and logs
+data/
+*.log
+
+# Build & bundle artifacts
+build/
+arkserver-lite.zip
+
+# Large Android-only patch assets (41 MB) - not needed when using direct official CDN
+assets/id_patch/

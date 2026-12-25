@@ -1,0 +1,27 @@
+{
+ "Info": {
+  "IsOpen": true,
+  "NewVersionURL": "https://l.hyenadata.com/s/1jgjct",
+  "AvailableVersions": [
+   "5.0.1.116851",
+   "5.0.0.116102",
+   "1.0",
+   "4.0.0.111888",
+   "4.0.1.113419"
+  ],
+  "TimeOffset": 0,
+  "PathDomain": "https://erdpu.gzxhcjz.com/GamePatch",
+  "PathDomains": "https://patch-arkre-labs.ecchi.xxx/GamePatch",
+  "PatchPosFix": "",
+  "IsSandbox": false,
+  "NewCatalogName": "catalog_117150",
+  "RedirectVersion": "5.0.0.116102",
+  "RedirectURL": "http://35.221.158.86:8088",
+  "AnnouceDomain": "http://10.0.2.2:8100/ann/banner.jsp?gameId=arkrecode_"
+ },
+ "ServerTime": {
+  "$date": 1793948406218
+ },
+ "IsCheckTime": true,
+ "Utc": "1793948406"
+}
